@@ -44,6 +44,7 @@ input[type="search"], select {
   border-radius: 8px; padding: 9px 11px; font: inherit; min-width: 220px;
 }
 input[type="search"]:focus, select:focus { outline: 2px solid var(--cyan); outline-offset: 1px; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
 .tabs { display: flex; gap: 6px; }
 .tabs button, .button {
   background: var(--panel); color: var(--text); border: 1px solid var(--line);
